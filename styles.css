@@ -1,0 +1,304 @@
+/* ===========================================
+   Path of Talent Hospital - Classic Elegant Style
+   =========================================== */
+
+/* ---------- Root Colors ---------- */
+:root {
+  --primary: #0a6ebd;
+  --primary-dark: #064c8c;
+  --secondary: #5e6c84;
+  --background: #f9fafc;
+  --surface: #ffffff;
+  --border: #e3e8ee;
+  --radius: 10px;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+  --font-main: "Poppins", "Segoe UI", Arial, sans-serif;
+}
+
+/* ---------- Global ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--background);
+  color: #1e1e1e;
+  margin: 0;
+  padding: 0;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  padding: 0.8rem 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.navbar-nav {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.nav-link {
+  color: #333;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: var(--primary);
+}
+
+.navbar-toggler {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.navbar-toggler span {
+  height: 2px;
+  width: 25px;
+  background: var(--primary);
+  margin: 4px 0;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+/* Responsive Navbar */
+@media (max-width: 991px) {
+  .navbar-toggler { display: flex; }
+  .navbar-nav {
+    display: none;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1rem;
+    margin-top: 0.5rem;
+  }
+  .navbar-nav.active { display: flex; }
+}
+
+/* ---------- Hero Section ---------- */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background: linear-gradient(to right, #fefefe, #f0f6fb);
+  padding: 3rem 1rem;
+  border-radius: var(--radius);
+  margin-top: 1rem;
+  box-shadow: var(--shadow);
+}
+
+.hero-text {
+  flex: 1 1 50%;
+}
+
+.hero-text h1 {
+  color: var(--primary-dark);
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  color: var(--secondary);
+  font-size: 1.05rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero img {
+  flex: 1 1 45%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* ---------- Sections ---------- */
+section {
+  margin: 3rem 0;
+}
+
+section h2 {
+  color: var(--primary-dark);
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+section h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background-color: var(--primary);
+  margin: 0.5rem auto 0;
+  border-radius: 3px;
+}
+
+/* ---------- Cards (Services, Patients, Doctors) ---------- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1rem;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card-title {
+  font-weight: 600;
+  color: var(--primary-dark);
+  margin-bottom: 0.5rem;
+}
+
+.card-text {
+  color: var(--secondary);
+  font-size: 0.95rem;
+}
+
+/* ---------- Doctor Cards ---------- */
+.doctor-card {
+  text-align: center;
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.doctor-card img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  border: 3px solid var(--primary);
+}
+
+/* ---------- Contact ---------- */
+.contact-info {
+  background: var(--surface);
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.contact-info h4 {
+  color: var(--primary-dark);
+  margin-bottom: 1rem;
+}
+
+.contact-info p {
+  color: var(--secondary);
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- Schedule Table ---------- */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.table thead {
+  background: var(--primary);
+  color: #fff;
+}
+
+.table th, .table td {
+  padding: 0.9rem;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: var(--surface);
+  color: var(--secondary);
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 1.2rem;
+  font-size: 0.95rem;
+  box-shadow: var(--shadow);
+}
+
+/* ---------- Buttons ---------- */
+.btn-primary {
+  background-color: var(--primary);
+  border: none;
+  color: #fff;
+  padding: 0.7rem 1.3rem;
+  border-radius: var(--radius);
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero img {
+    margin-top: 1.5rem;
+    width: 90%;
+  }
+}
+/* خصائص الزر */
+.hamburger-line {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: #333;
+  margin: 5px 0;
+}
+
+/* لإظهار القائمة عند فتح الهامبرغر */
+#mainNav {
+  transition: max-height 0.3s ease;
+}
+
+#mainNav.show {
+  display: block !important;
+}
